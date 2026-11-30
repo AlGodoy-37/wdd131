@@ -39,6 +39,9 @@ footer {
     padding: 1.5rem;
     border-top: 2px solid #f6cfa3;
 }
+.book {
+    margin-bottom: 2rem;
+}
 .book-info {
     text-align: right;
     font-size: 0.9rem;
